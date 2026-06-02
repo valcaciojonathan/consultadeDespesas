@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Despesa</title>
+    <link rel="stylesheet" href="estilo.css">
+    
+</head>
+<body>
+    <header>
+        <ul>
+            <img src="controleDespesa.png" alt="logo">
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="consulta.html">Consulta</a></li>
+        </ul>
+    </header>
+
+    <section>
+        <h1> Registro de Despesa</h1>
+        <select id="ano">
+            <option value="">ano</option>
+            <option value="2025">2025</option>
+            <option value="2026">2026</option>
+            <option value="2027">2027</option>
+        </select>
+        <select id="mes">
+            <option value="">Mês</option>
+            <option value="Janeiro">Janeiro</option>
+            <option value="Fevereiro">Fevereiro</option>
+            <option value="Março">Março</option>
+            <option value="Abril">Abril</option>
+            <option value="Maio">Maio</option>
+            <option value="Junho">Junho</option>
+            <option value="Julho">Julho</option>
+            <option value="Agosto">Agosto</option>
+            <option value="Setembro">Setembro</option>
+            <option value="Outubro">Outubro</option>
+            <option value="Novembro">Novembro</option>
+            <option value="Dezembro">Dezembro</option>
+        </select>
+        <input type="number" placeholder="dia" max="31" min="1" id="dia">
+        <input type="text" placeholder="Descrição" size="100" id="descricao">
+        <input type="text" placeholder="Valor" id="valor">
+        
+        <select id="tipo">
+            <option value="">Tipo</option>
+            <option value="alimentação">Alimentação</option>
+            <option value="lazer">Lazer</option>
+            <option value="educacao">Educação</option>
+            <option value="saude">Saúde</option>
+            <option value="transporte">Transporte</option>
+
+            
+            </select>
+    </section>
+    
+</body>
+</html>
